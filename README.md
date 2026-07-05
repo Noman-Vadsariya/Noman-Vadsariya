@@ -1,4 +1,4 @@
-### Hi, I'm Noman 👋
+### Hi, I'm Noman Vadsariya 👋
 
 Software Engineer with a backend and applied-ML focus, currently pursuing an MS in Computer Science (AI) at USC.
 
@@ -55,7 +55,3 @@ Software Engineer with a backend and applied-ML focus, currently pursuing an MS 
 | [Employe-Management-System](https://github.com/Noman-Vadsariya/Employe-Management-System) | Terminal-based employee management system in C with encrypted file storage |
 | [NC_Methods](https://github.com/Noman-Vadsariya/NC_Methods) | Numerical/analytical methods implemented in Python |
 | [Algo_project](https://github.com/Noman-Vadsariya/Algo_project) | Algorithms and data structures implementations |
-
-#### GitHub stats
-
-![Noman's GitHub stats](https://github-readme-stats.vercel.app/api?username=Noman-Vadsariya&show_icons=true&theme=default)
